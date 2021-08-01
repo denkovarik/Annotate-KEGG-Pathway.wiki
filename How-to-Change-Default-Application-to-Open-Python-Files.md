@@ -12,7 +12,7 @@ This tutorial goes over how to change the default application that opens python 
 
 ![Select Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/select_python.png)
 
-4. If you were able to find and select python from the above step, then skip to step #. Otherwise, in the search bar, search for python.
+4. If you were able to find and select python from the above step, then skip to step 10. Otherwise, in the search bar, search for python.
 
 ![Search Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/search_python.png)
 
@@ -35,3 +35,9 @@ This tutorial goes over how to change the default application that opens python 
 9. Select the Python app then click 'Open'.
 
 ![Select Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/select_python2.png)
+
+10. Select 'Apply'. Then select 'Ok".
+
+![Apply](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/apply_changes.png)
+
+11. That's it! Your python files should now run when you double click on them.
