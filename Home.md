@@ -1,3 +1,3 @@
 Welcome to the Annotate-KEGG-Pathway wiki!
 
-[Page Name](wiki/Page-Name)
+[How to Change Default Application to Open Python File](https://github.com/denkovarik/Annotate-KEGG-Pathway/wiki/How-to-Change-Default-Application-to-Open-Python-Files)
