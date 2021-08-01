@@ -7,3 +7,7 @@ This tutorial goes over how to change the default application that opens python 
 2. Under the 'General' table next to 'Opens with: ', select "Change".
 
 ![Change](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/change_default_easy_1.png)
+
+3. Search for and select Python. It may be under 'Other options'. If not, then select more apps and scroll down until you find Python.
+
+![Select Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/select_python.png)
