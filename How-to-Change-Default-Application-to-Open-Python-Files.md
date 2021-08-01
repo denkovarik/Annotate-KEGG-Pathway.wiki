@@ -11,3 +11,13 @@ This tutorial goes over how to change the default application that opens python 
 3. Search for and select Python. It may be under 'Other options'. If not, then select more apps and scroll down until you find Python.
 
 ![Select Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/select_python.png)
+
+4. If you were able to find and select python from the above step, then skip to step #. Otherwise, in the search bar, search for python.
+
+![Search Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/search_python.png)
+
+5. If python does not come up in the search, then you need to install Python for Windows. Please see the Setup instructions in the README for more information. Otherwise, right click on the Python App and select 'Open file location'.
+
+6. Select the down arrow at the top of the file explored and copy the path to the Python application.
+
+![Copy Python Path](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/copy_python_path.png)
