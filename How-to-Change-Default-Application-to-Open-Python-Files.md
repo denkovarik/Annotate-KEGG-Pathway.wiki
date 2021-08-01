@@ -21,3 +21,17 @@ This tutorial goes over how to change the default application that opens python 
 6. Select the down arrow at the top of the file explored and copy the path to the Python application.
 
 ![Copy Python Path](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/copy_python_path.png)
+
+7. Repeat steps 1 and 2.
+
+8. After selecting 'More apps' and scrolling all the way to the bottom, select 'Look for another app on this PC'.
+
+![Look for another app on this PC](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/look_for_another_app.png)
+
+9. At the top of the file explorer that pops up, select the down arrow and paste in the path to the python program. Then press Enter.
+
+![Paste in Python Path](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/paste_python_path.png)
+
+9. Select the Python app then click 'Open'.
+
+![Select Python](https://github.com/denkovarik/Annotate-KEGG-Pathway/blob/main/images/select_python2.png)
